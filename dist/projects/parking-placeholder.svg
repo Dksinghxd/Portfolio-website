@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f1419;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1f2e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4f7cff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9a6bff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="800" fill="url(#bgGradient)"/>
+  
+  <!-- Header -->
+  <rect width="1200" height="120" fill="#0a0e17" opacity="0.8"/>
+  <text x="60" y="85" font-size="48" font-weight="bold" fill="url(#accentGradient)" font-family="Arial">Parking Management</text>
+  
+  <!-- Main content -->
+  <g>
+    <rect x="60" y="160" width="1080" height="600" fill="#16202d" rx="16" opacity="0.6"/>
+    
+    <!-- Status cards -->
+    <g>
+      <!-- Total Spaces -->
+      <rect x="100" y="200" width="240" height="120" fill="#1f2937" rx="10"/>
+      <text x="130" y="235" font-size="14" fill="#a0aec0" font-family="Arial">Total Spaces</text>
+      <text x="130" y="280" font-size="42" fill="url(#accentGradient)" font-family="Arial" font-weight="bold">150</text>
+      
+      <!-- Available -->
+      <rect x="380" y="200" width="240" height="120" fill="#1f2937" rx="10"/>
+      <text x="410" y="235" font-size="14" fill="#a0aec0" font-family="Arial">Available</text>
+      <text x="410" y="280" font-size="42" fill="#10b981" font-family="Arial" font-weight="bold">42</text>
+      
+      <!-- Occupied -->
+      <rect x="660" y="200" width="240" height="120" fill="#1f2937" rx="10"/>
+      <text x="690" y="235" font-size="14" fill="#a0aec0" font-family="Arial">Occupied</text>
+      <text x="690" y="280" font-size="42" fill="#f59e0b" font-family="Arial" font-weight="bold">108</text>
+      
+      <!-- Reserved -->
+      <rect x="940" y="200" width="120" height="120" fill="#1f2937" rx="10"/>
+      <text x="960" y="235" font-size="14" fill="#a0aec0" font-family="Arial">Reserved</text>
+      <text x="960" y="280" font-size="32" fill="#ef4444" font-family="Arial" font-weight="bold">0</text>
+    </g>
+    
+    <!-- Parking lot grid visualization -->
+    <text x="100" y="380" font-size="18" fill="#e0e7ff" font-family="Arial" font-weight="bold">Parking Lot Layout</text>
+    
+    <g>
+      <!-- Row A -->
+      <text x="100" y="420" font-size="12" fill="#a0aec0" font-family="Arial">Row A:</text>
+      
+      <!-- Occupied spots -->
+      <rect x="200" y="410" width="25" height="25" fill="#f59e0b" rx="4"/>
+      <rect x="235" y="410" width="25" height="25" fill="#f59e0b" rx="4"/>
+      <rect x="270" y="410" width="25" height="25" fill="#10b981" rx="4"/>
+      <rect x="305" y="410" width="25" height="25" fill="#f59e0b" rx="4"/>
+      <rect x="340" y="410" width="25" height="25" fill="#10b981" rx="4"/>
+      <rect x="375" y="410" width="25" height="25" fill="#10b981" rx="4"/>
+      
+      <!-- Row B -->
+      <text x="100" y="475" font-size="12" fill="#a0aec0" font-family="Arial">Row B:</text>
+      <rect x="200" y="465" width="25" height="25" fill="#10b981" rx="4"/>
+      <rect x="235" y="465" width="25" height="25" fill="#f59e0b" rx="4"/>
+      <rect x="270" y="465" width="25" height="25" fill="#f59e0b" rx="4"/>
+      <rect x="305" y="465" width="25" height="25" fill="#10b981" rx="4"/>
+      <rect x="340" y="465" width="25" height="25" fill="#f59e0b" rx="4"/>
+      <rect x="375" y="465" width="25" height="25" fill="#10b981" rx="4"/>
+      
+      <!-- Row C -->
+      <text x="100" y="530" font-size="12" fill="#a0aec0" font-family="Arial">Row C:</text>
+      <rect x="200" y="520" width="25" height="25" fill="#f59e0b" rx="4"/>
+      <rect x="235" y="520" width="25" height="25" fill="#f59e0b" rx="4"/>
+      <rect x="270" y="520" width="25" height="25" fill="#10b981" rx="4"/>
+      <rect x="305" y="520" width="25" height="25" fill="#f59e0b" rx="4"/>
+      <rect x="340" y="520" width="25" height="25" fill="#10b981" rx="4"/>
+      <rect x="375" y="520" width="25" height="25" fill="#f59e0b" rx="4"/>
+    </g>
+    
+    <!-- Legend -->
+    <g>
+      <rect x="650" y="410" width="20" height="20" fill="#f59e0b" rx="3"/>
+      <text x="685" y="425" font-size="12" fill="#cbd5e0" font-family="Arial">Occupied</text>
+      
+      <rect x="650" y="450" width="20" height="20" fill="#10b981" rx="3"/>
+      <text x="685" y="465" font-size="12" fill="#cbd5e0" font-family="Arial">Available</text>
+      
+      <rect x="650" y="490" width="20" height="20" fill="url(#accentGradient)" rx="3"/>
+      <text x="685" y="505" font-size="12" fill="#cbd5e0" font-family="Arial">Reserved</text>
+    </g>
+  </g>
+  
+  <!-- Bottom accent -->
+  <line x1="0" y1="795" x2="1200" y2="795" stroke="url(#accentGradient)" stroke-width="5"/>
+</svg>

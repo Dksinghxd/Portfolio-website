@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Professional portfolio showcasing projects, skills, certifications, and achievements."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-CyE0_Q9X.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BJMgerHA.css">
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand" id="brandName">DV Portfolio</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          ☰
+        </button>
+        <nav class="nav" id="mainNav">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#resume" class="nav-link">Resume</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#certifications" class="nav-link">Certifications</a>
+          <a href="#achievements" class="nav-link">Achievements</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="container hero-content">
+          <div
+            class="avatar"
+            id="heroAvatar"
+            style="
+              background-image: url(&quot;/Image/dsingh9.jpg&quot;);
+              background-size: cover;
+              background-position: center;
+            "
+          >
+            <img id="profileImg" alt="Deepak Kumar" class="profile-img" />
+          </div>
+          <p class="tagline" id="heroTagline">Build. Solve. Improve.</p>
+          <h1 id="heroName">Deepak kumar</h1>
+          <h2 id="heroRole">Full Stack Developer</h2>
+          <p class="hero-description" id="heroDescription"></p>
+          <div class="chip-row" id="heroTechChips"></div>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <h2 class="section-title">About Me</h2>
+          <div class="about-grid">
+            <aside class="about-side">
+              <article class="panel">
+                <h3>Quick Facts</h3>
+                <ul class="facts-list" id="quickFacts"></ul>
+              </article>
+              <article class="panel">
+                <h3>When I'm Not Coding</h3>
+                <ul class="hobby-list" id="hobbies"></ul>
+              </article>
+            </aside>
+            <div class="about-main">
+              <article class="panel">
+                <h3>My Journey</h3>
+                <div id="journeyText" class="stacked-text"></div>
+              </article>
+              <article class="panel">
+                <h3>My Approach</h3>
+                <p id="approachText"></p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="resume">
+        <div class="container">
+          <h2 class="section-title">My Resume</h2>
+          <div class="resume-grid">
+            <div class="panel">
+              <h3>Experience</h3>
+              <div id="experienceTimeline" class="timeline"></div>
+            </div>
+            <div class="panel">
+              <h3>Education</h3>
+              <div id="educationTimeline" class="timeline"></div>
+            </div>
+          </div>
+          <div class="resume-download-wrap">
+            <a
+              id="resumeDownload"
+              class="btn btn-primary"
+              href="#"
+              target="_blank"
+              rel="noreferrer"
+              >Download Resume</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <h2 class="section-title">Technical Arsenal</h2>
+          <p class="section-subtitle">
+            A showcase of technologies I’ve mastered on my journey.
+          </p>
+          <div class="skills-grid" id="skillsGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            A showcase of work spanning apps, APIs, and interactive products.
+          </p>
+          <div class="filter-row" id="projectFilters"></div>
+          <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="certifications">
+        <div class="container">
+          <h2 class="section-title">Certifications</h2>
+          <div class="cert-grid" id="certGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="achievements">
+        <div class="container">
+          <h2 class="section-title">Achievements</h2>
+          <div class="achievement-list" id="achievementList"></div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-wrap panel">
+          <h2 class="section-title">Let’s Connect</h2>
+          <p id="contactLine"></p>
+          <div class="contact-links" id="contactLinks"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p id="footerText"></p>
+      </div>
+    </footer>
+
+  </body>
+</html>
